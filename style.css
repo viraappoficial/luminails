@@ -172,5 +172,10 @@ nav a:hover { color: var(--vinho); }
   .agenda-texto { justify-self: start; }
 }
 
-/* Legenda escura nos quadros claros, para dar para ler */
-.m:nth-child(6n+3) figcaption { color: var(--cafe); text-shadow: none; }
+/* Escurece levemente a base das fotos para a legenda ficar legível */
+.m::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 45%;
+  background: linear-gradient(to top, rgba(43,29,26,.7), transparent);
+  pointer-events: none;
+}
+.m figcaption { z-index: 1; }
