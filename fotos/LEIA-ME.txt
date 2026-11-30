@@ -1,0 +1,10 @@
+PASTA DE FOTOS DO SITE
+
+Coloque aqui as fotos com EXATAMENTE estes nomes (em .jpg):
+
+  capa-1.jpg ... capa-3.jpg        -> colagem do topo do site
+  trabalho-1.jpg ... trabalho-6.jpg -> portfolio
+  sobre.jpg                         -> foto da profissional
+
+Enquanto uma foto nao existir, o site mostra so a cor no lugar.
+Use fotos suas ou de bancos gratuitos (Unsplash, Pexels), respeitando a licenca.

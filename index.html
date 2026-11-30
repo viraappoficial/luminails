@@ -3,129 +3,140 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <!-- Faz o site se ajustar bem no celular -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lumi Nails | Nail Designer</title>
-  <meta name="description" content="Nail design delicado e feito sob medida. Agende seu horário.">
+  <meta name="description" content="Nail design autoral, feito sob medida. Agende seu horário.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-  <!-- Liga o arquivo de aparência (CSS) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- TOPO: logo e menu -->
+  <!-- TOPO -->
   <header class="topo">
-    <a href="#inicio" class="logo">Lumi <span>Nails</span></a>
+    <a href="#inicio" class="logo">lumi<em>nails</em></a>
     <nav>
       <a href="#servicos">Serviços</a>
       <a href="#portfolio">Portfólio</a>
       <a href="#sobre">Sobre</a>
-      <a href="#agenda" class="botao-menu">Agendar</a>
+      <a href="#agenda" class="nav-agendar">Agendar</a>
     </nav>
   </header>
 
   <main>
-    <!-- INÍCIO: a primeira coisa que a pessoa vê -->
+    <!-- INÍCIO: texto de um lado, colagem de fotos do outro -->
     <section id="inicio" class="hero">
-      <p class="etiqueta">Nail designer</p>
-      <h1>Unhas que contam a sua história</h1>
-      <p class="hero-texto">Design delicado, cuidado em cada detalhe e um momento só seu.</p>
-      <a href="#agenda" class="botao">Agendar horário</a>
+      <div class="hero-texto">
+        <p class="etiqueta">Nail designer · Est. 2025</p>
+        <h1>Unhas com <em>assinatura</em>.</h1>
+        <p class="hero-sub">Design autoral, feito à mão e pensado para a sua rotina. Nada de unha igual à de todo mundo.</p>
+        <a href="#agenda" class="botao">Agendar horário</a>
+      </div>
+
+      <!-- Colagem. Cada quadro usa uma foto da pasta "fotos". Sem foto, aparece só a cor. -->
+      <div class="colagem">
+        <figure class="q q1"><img src="fotos/capa-1.jpg" alt="Unhas nude com detalhe" onerror="this.remove()"></figure>
+        <figure class="q q2"><img src="fotos/capa-2.jpg" alt="Unhas vinho" onerror="this.remove()"></figure>
+        <figure class="q q3"><img src="fotos/capa-3.jpg" alt="Nail art minimalista" onerror="this.remove()"></figure>
+      </div>
     </section>
 
-    <!-- SERVIÇOS -->
+    <!-- FAIXA com palavras rolando -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>gel</span><span>•</span><span>alongamento</span><span>•</span><span>nail art</span><span>•</span><span>francesinha</span><span>•</span><span>cromado</span><span>•</span>
+        <span>gel</span><span>•</span><span>alongamento</span><span>•</span><span>nail art</span><span>•</span><span>francesinha</span><span>•</span><span>cromado</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- SERVIÇOS: lista numerada -->
     <section id="servicos" class="secao">
-      <h2>Serviços</h2>
-      <p class="subtitulo">Valores fictícios, só de exemplo.</p>
-      <div class="cartoes">
-        <article class="cartao">
-          <h3>Esmaltação em gel</h3>
-          <p>Cor perfeita e brilho que dura até 20 dias.</p>
-          <strong>R$ 80</strong>
-        </article>
-        <article class="cartao">
-          <h3>Alongamento</h3>
-          <p>Fibra ou gel, no formato que combina com você.</p>
-          <strong>R$ 160</strong>
-        </article>
-        <article class="cartao">
-          <h3>Nail art</h3>
-          <p>Desenhos, pedrarias e efeitos feitos à mão.</p>
-          <strong>a partir de R$ 30</strong>
-        </article>
-        <article class="cartao">
-          <h3>Manutenção</h3>
-          <p>Reposição e cuidado para manter tudo impecável.</p>
-          <strong>R$ 110</strong>
-        </article>
+      <div class="cabeca">
+        <p class="etiqueta">01</p>
+        <h2>Serviços</h2>
       </div>
+      <ul class="lista">
+        <li><span class="num">i.</span><div><h3>Esmaltação em gel</h3><p>Cor impecável e brilho por até 20 dias.</p></div><span class="preco">R$ 80</span></li>
+        <li><span class="num">ii.</span><div><h3>Alongamento</h3><p>Fibra ou gel, no formato que combina com sua mão.</p></div><span class="preco">R$ 160</span></li>
+        <li><span class="num">iii.</span><div><h3>Nail art</h3><p>Desenho, pedraria e efeitos feitos à mão livre.</p></div><span class="preco">a partir de R$ 30</span></li>
+        <li><span class="num">iv.</span><div><h3>Manutenção</h3><p>Reposição e cuidado para manter tudo no lugar.</p></div><span class="preco">R$ 110</span></li>
+      </ul>
+      <p class="nota">Valores fictícios, apenas de exemplo.</p>
     </section>
 
-    <!-- PORTFÓLIO: por enquanto são blocos coloridos no lugar das fotos -->
-    <section id="portfolio" class="secao secao-clara">
-      <h2>Portfólio</h2>
-      <p class="subtitulo">Fotos de exemplo. Depois trocamos pelas reais.</p>
-      <div class="galeria">
-        <div class="foto f1"><span>French rosé</span></div>
-        <div class="foto f2"><span>Glitter dourado</span></div>
-        <div class="foto f3"><span>Nude clássico</span></div>
-        <div class="foto f4"><span>Flores delicadas</span></div>
-        <div class="foto f5"><span>Cromado perolado</span></div>
-        <div class="foto f6"><span>Vermelho gloss</span></div>
+    <!-- PORTFÓLIO: mural de fotos em colunas -->
+    <section id="portfolio" class="secao secao-escura">
+      <div class="cabeca">
+        <p class="etiqueta">02</p>
+        <h2>Portfólio</h2>
       </div>
+      <div class="mural">
+        <figure class="m m-alto"><img src="fotos/trabalho-1.jpg" alt="Trabalho 1" onerror="this.remove()"><figcaption>french rosé</figcaption></figure>
+        <figure class="m m-baixo"><img src="fotos/trabalho-2.jpg" alt="Trabalho 2" onerror="this.remove()"><figcaption>nude clássico</figcaption></figure>
+        <figure class="m m-medio"><img src="fotos/trabalho-3.jpg" alt="Trabalho 3" onerror="this.remove()"><figcaption>vinho gloss</figcaption></figure>
+        <figure class="m m-baixo"><img src="fotos/trabalho-4.jpg" alt="Trabalho 4" onerror="this.remove()"><figcaption>cromado</figcaption></figure>
+        <figure class="m m-alto"><img src="fotos/trabalho-5.jpg" alt="Trabalho 5" onerror="this.remove()"><figcaption>flores finas</figcaption></figure>
+        <figure class="m m-medio"><img src="fotos/trabalho-6.jpg" alt="Trabalho 6" onerror="this.remove()"><figcaption>glitter dourado</figcaption></figure>
+      </div>
+      <p class="nota nota-clara">Espaços de exemplo. As fotos reais entram pela pasta “fotos”.</p>
     </section>
 
     <!-- SOBRE -->
     <section id="sobre" class="secao sobre">
-      <div class="sobre-imagem" aria-hidden="true">foto da profissional</div>
+      <figure class="sobre-foto"><img src="fotos/sobre.jpg" alt="A profissional" onerror="this.remove()"></figure>
       <div>
-        <h2>Sobre a Lumi</h2>
-        <p>A Lumi Nails nasceu da paixão por transformar pequenos detalhes em arte. Aqui, cada atendimento é calmo, individual e pensado para você sair se sentindo linda.</p>
-        <p>Atendimento com hora marcada, materiais de qualidade e todo o cuidado com a higiene.</p>
-        <p class="aviso">Texto fictício, será trocado pela história real do seu negócio.</p>
+        <p class="etiqueta">03</p>
+        <h2>Sobre a <em>Lumi</em></h2>
+        <p class="citacao">“Unha bonita é a que parece com quem usa.”</p>
+        <p>A Lumi Nails nasceu da vontade de transformar um detalhe pequeno em algo pessoal. O atendimento é calmo, individual e com hora marcada, com materiais de qualidade e todo o cuidado com a higiene.</p>
+        <p class="nota">Texto fictício. Será trocado pela história real do negócio.</p>
       </div>
     </section>
 
-    <!-- AGENDA: o formulário monta uma mensagem e abre o WhatsApp -->
-    <section id="agenda" class="secao secao-clara">
-      <h2>Agende seu horário</h2>
-      <p class="subtitulo">Escolha o serviço e o dia. Você será levada ao WhatsApp para confirmar.</p>
+    <!-- AGENDA -->
+    <section id="agenda" class="secao agenda">
+      <div class="agenda-texto">
+        <p class="etiqueta etiqueta-clara">04</p>
+        <h2>Agende seu <em>horário</em></h2>
+        <p>Escolha o serviço, o dia e o horário. Você será levada ao WhatsApp para confirmar.</p>
+      </div>
       <form id="form-agenda" class="form">
         <label>Seu nome
           <input type="text" id="nome" required placeholder="Maria">
         </label>
         <label>Serviço
           <select id="servico" required>
-            <option value="">Selecione...</option>
+            <option value="">Selecione</option>
             <option>Esmaltação em gel</option>
             <option>Alongamento</option>
             <option>Nail art</option>
             <option>Manutenção</option>
           </select>
         </label>
-        <label>Dia
-          <input type="date" id="dia" required>
-        </label>
-        <label>Horário
-          <select id="hora" required>
-            <option value="">Selecione...</option>
-            <option>09:00</option><option>10:30</option><option>13:00</option>
-            <option>14:30</option><option>16:00</option><option>17:30</option>
-          </select>
-        </label>
-        <button type="submit" class="botao">Enviar pelo WhatsApp</button>
+        <div class="par">
+          <label>Dia
+            <input type="date" id="dia" required>
+          </label>
+          <label>Horário
+            <select id="hora" required>
+              <option value="">Selecione</option>
+              <option>09:00</option><option>10:30</option><option>13:00</option>
+              <option>14:30</option><option>16:00</option><option>17:30</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit" class="botao botao-claro">Enviar pelo WhatsApp</button>
       </form>
     </section>
   </main>
 
   <footer class="rodape">
-    <p class="logo">Lumi <span>Nails</span></p>
-    <p>Rua Exemplo, 123, Sua Cidade · Seg a Sáb, 9h às 18h</p>
+    <p class="logo">lumi<em>nails</em></p>
+    <p>Rua Exemplo, 123 · Sua Cidade · Seg a Sáb, 9h às 18h</p>
     <p>@lumi.nails (exemplo)</p>
   </footer>
 
-  <!-- Liga o arquivo de comportamento (JavaScript) -->
   <script src="script.js"></script>
 </body>
 </html>
