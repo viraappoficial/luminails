@@ -179,3 +179,6 @@ nav a:hover { color: var(--vinho); }
   pointer-events: none;
 }
 .m figcaption { z-index: 1; }
+
+/* Tom quente em todas as fotos, para combinarem com a paleta nude/vinho */
+.q img, .m img, .sobre-foto img { filter: sepia(.3) saturate(.8) contrast(1.05) brightness(.97); }
