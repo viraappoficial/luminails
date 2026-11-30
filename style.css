@@ -1,0 +1,131 @@
+/* O CSS é a "aparência" do site: cores, fontes, tamanhos e posições. */
+
+/* Aqui guardamos as cores num lugar só. Mude aqui e o site inteiro muda. */
+:root {
+  --rosa: #e8a0b4;
+  --rosa-escuro: #c9718c;
+  --rosa-claro: #fdf0f3;
+  --dourado: #c9a46a;
+  --texto: #4a3a40;
+  --branco: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  color: var(--texto);
+  background: var(--branco);
+  line-height: 1.7;
+}
+
+h1, h2, h3, .logo { font-family: 'Playfair Display', serif; font-weight: 500; }
+
+/* TOPO */
+.topo {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 8px;
+  padding: 14px 24px;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rosa-claro);
+}
+.logo { font-size: 1.5rem; color: var(--texto); text-decoration: none; }
+.logo span { color: var(--rosa-escuro); font-style: italic; }
+nav { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+nav a { color: var(--texto); text-decoration: none; font-size: .9rem; }
+nav a:hover { color: var(--rosa-escuro); }
+.botao-menu {
+  background: var(--rosa-escuro); color: var(--branco); padding: 6px 16px; border-radius: 20px;
+}
+.botao-menu:hover { color: var(--branco); background: var(--dourado); }
+
+/* INÍCIO */
+.hero {
+  text-align: center;
+  padding: 110px 24px;
+  background: linear-gradient(160deg, var(--rosa-claro), #f9d9e2 60%, #f3e3d0);
+}
+.etiqueta { text-transform: uppercase; letter-spacing: 4px; font-size: .8rem; color: var(--rosa-escuro); }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.2; margin: 16px auto; max-width: 700px; }
+.hero-texto { max-width: 480px; margin: 0 auto 32px; }
+
+.botao {
+  display: inline-block; border: 0; cursor: pointer;
+  background: var(--rosa-escuro); color: var(--branco);
+  padding: 14px 32px; border-radius: 30px;
+  font: 500 1rem 'Poppins', sans-serif; text-decoration: none;
+  transition: background .2s, transform .2s;
+}
+.botao:hover { background: var(--dourado); transform: translateY(-2px); }
+
+/* SEÇÕES */
+.secao { padding: 80px 24px; max-width: 1000px; margin: 0 auto; }
+.secao-clara { max-width: none; background: var(--rosa-claro); }
+.secao-clara > * { max-width: 1000px; margin-left: auto; margin-right: auto; }
+.secao h2 { font-size: 2.2rem; text-align: center; }
+.subtitulo { text-align: center; font-size: .85rem; opacity: .7; margin-bottom: 40px; }
+
+/* CARTÕES DE SERVIÇO */
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+.cartao {
+  background: var(--branco); padding: 28px 22px; border-radius: 16px;
+  border: 1px solid var(--rosa-claro); box-shadow: 0 4px 16px rgba(201,113,140,.08);
+}
+.cartao h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.cartao p { font-size: .9rem; margin-bottom: 14px; }
+.cartao strong { color: var(--rosa-escuro); font-weight: 500; }
+
+/* GALERIA (blocos coloridos no lugar das fotos) */
+.galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.foto {
+  aspect-ratio: 1; border-radius: 16px;
+  display: flex; align-items: flex-end; padding: 16px;
+  color: var(--branco); font-family: 'Playfair Display', serif; font-size: 1.1rem;
+  text-shadow: 0 1px 4px rgba(0,0,0,.3);
+  transition: transform .3s;
+}
+.foto:hover { transform: scale(1.03); }
+.f1 { background: linear-gradient(135deg, #f7d6df, #e8a0b4); }
+.f2 { background: linear-gradient(135deg, #e9d3a7, #c9a46a); }
+.f3 { background: linear-gradient(135deg, #f1e0d4, #d9b8a0); }
+.f4 { background: linear-gradient(135deg, #f4c9d6, #b88ab3); }
+.f5 { background: linear-gradient(135deg, #dfe6f2, #b9a8d6); }
+.f6 { background: linear-gradient(135deg, #e4647f, #a8324d); }
+
+/* SOBRE */
+.sobre { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: center; }
+.sobre h2 { text-align: left; margin-bottom: 16px; }
+.sobre p { margin-bottom: 12px; }
+.sobre-imagem {
+  aspect-ratio: 4/5; border-radius: 200px 200px 16px 16px;
+  background: linear-gradient(160deg, #f9d9e2, var(--rosa));
+  display: flex; align-items: center; justify-content: center; color: var(--branco);
+}
+.aviso { font-size: .8rem; opacity: .6; font-style: italic; }
+
+/* FORMULÁRIO */
+.form {
+  max-width: 480px !important; display: grid; gap: 16px;
+  background: var(--branco); padding: 32px; border-radius: 16px;
+}
+.form label { display: grid; gap: 6px; font-size: .9rem; }
+.form input, .form select {
+  padding: 12px; border: 1px solid #ead3da; border-radius: 10px;
+  font: inherit; background: var(--branco);
+}
+.form input:focus, .form select:focus { outline: 2px solid var(--rosa); }
+
+/* RODAPÉ */
+.rodape { text-align: center; padding: 40px 24px; background: var(--texto); color: #e9dde1; font-size: .85rem; }
+.rodape .logo { color: var(--branco); margin-bottom: 8px; }
+
+/* CELULAR: ajusta o que ficar apertado */
+@media (max-width: 700px) {
+  .sobre { grid-template-columns: 1fr; }
+  .sobre-imagem { max-width: 260px; margin: 0 auto; }
+  .hero { padding: 80px 24px; }
+}

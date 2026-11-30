@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- O HTML é o "esqueleto" do site: diz o que existe na página. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Faz o site se ajustar bem no celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumi Nails | Nail Designer</title>
+  <meta name="description" content="Nail design delicado e feito sob medida. Agende seu horário.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Liga o arquivo de aparência (CSS) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPO: logo e menu -->
+  <header class="topo">
+    <a href="#inicio" class="logo">Lumi <span>Nails</span></a>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#agenda" class="botao-menu">Agendar</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INÍCIO: a primeira coisa que a pessoa vê -->
+    <section id="inicio" class="hero">
+      <p class="etiqueta">Nail designer</p>
+      <h1>Unhas que contam a sua história</h1>
+      <p class="hero-texto">Design delicado, cuidado em cada detalhe e um momento só seu.</p>
+      <a href="#agenda" class="botao">Agendar horário</a>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="secao">
+      <h2>Serviços</h2>
+      <p class="subtitulo">Valores fictícios, só de exemplo.</p>
+      <div class="cartoes">
+        <article class="cartao">
+          <h3>Esmaltação em gel</h3>
+          <p>Cor perfeita e brilho que dura até 20 dias.</p>
+          <strong>R$ 80</strong>
+        </article>
+        <article class="cartao">
+          <h3>Alongamento</h3>
+          <p>Fibra ou gel, no formato que combina com você.</p>
+          <strong>R$ 160</strong>
+        </article>
+        <article class="cartao">
+          <h3>Nail art</h3>
+          <p>Desenhos, pedrarias e efeitos feitos à mão.</p>
+          <strong>a partir de R$ 30</strong>
+        </article>
+        <article class="cartao">
+          <h3>Manutenção</h3>
+          <p>Reposição e cuidado para manter tudo impecável.</p>
+          <strong>R$ 110</strong>
+        </article>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO: por enquanto são blocos coloridos no lugar das fotos -->
+    <section id="portfolio" class="secao secao-clara">
+      <h2>Portfólio</h2>
+      <p class="subtitulo">Fotos de exemplo. Depois trocamos pelas reais.</p>
+      <div class="galeria">
+        <div class="foto f1"><span>French rosé</span></div>
+        <div class="foto f2"><span>Glitter dourado</span></div>
+        <div class="foto f3"><span>Nude clássico</span></div>
+        <div class="foto f4"><span>Flores delicadas</span></div>
+        <div class="foto f5"><span>Cromado perolado</span></div>
+        <div class="foto f6"><span>Vermelho gloss</span></div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao sobre">
+      <div class="sobre-imagem" aria-hidden="true">foto da profissional</div>
+      <div>
+        <h2>Sobre a Lumi</h2>
+        <p>A Lumi Nails nasceu da paixão por transformar pequenos detalhes em arte. Aqui, cada atendimento é calmo, individual e pensado para você sair se sentindo linda.</p>
+        <p>Atendimento com hora marcada, materiais de qualidade e todo o cuidado com a higiene.</p>
+        <p class="aviso">Texto fictício, será trocado pela história real do seu negócio.</p>
+      </div>
+    </section>
+
+    <!-- AGENDA: o formulário monta uma mensagem e abre o WhatsApp -->
+    <section id="agenda" class="secao secao-clara">
+      <h2>Agende seu horário</h2>
+      <p class="subtitulo">Escolha o serviço e o dia. Você será levada ao WhatsApp para confirmar.</p>
+      <form id="form-agenda" class="form">
+        <label>Seu nome
+          <input type="text" id="nome" required placeholder="Maria">
+        </label>
+        <label>Serviço
+          <select id="servico" required>
+            <option value="">Selecione...</option>
+            <option>Esmaltação em gel</option>
+            <option>Alongamento</option>
+            <option>Nail art</option>
+            <option>Manutenção</option>
+          </select>
+        </label>
+        <label>Dia
+          <input type="date" id="dia" required>
+        </label>
+        <label>Horário
+          <select id="hora" required>
+            <option value="">Selecione...</option>
+            <option>09:00</option><option>10:30</option><option>13:00</option>
+            <option>14:30</option><option>16:00</option><option>17:30</option>
+          </select>
+        </label>
+        <button type="submit" class="botao">Enviar pelo WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="logo">Lumi <span>Nails</span></p>
+    <p>Rua Exemplo, 123, Sua Cidade · Seg a Sáb, 9h às 18h</p>
+    <p>@lumi.nails (exemplo)</p>
+  </footer>
+
+  <!-- Liga o arquivo de comportamento (JavaScript) -->
+  <script src="script.js"></script>
+</body>
+</html>
