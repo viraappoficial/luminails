@@ -2,7 +2,9 @@ PASTA DE FOTOS DO SITE
 
 Coloque aqui as fotos com EXATAMENTE estes nomes (em .jpg):
 
-  capa-1.jpg ... capa-3.jpg        -> colagem do topo do site
+  capa-1.jpg                       -> foto grande da abertura (a mais importante)
+  capa-2.jpg, capa-3.jpg           -> usadas nos cartoes e na galeria
+  ambiente.jpg                     -> foto do estudio/ambiente (secao Bem-vinda)
   trabalho-1.jpg ... trabalho-6.jpg -> portfolio
   sobre.jpg                         -> foto da profissional
 
