@@ -185,3 +185,20 @@ blockquote b { display: grid; place-items: center; width: 36px; height: 36px; bo
   .rodape { grid-template-columns: 1fr; gap: 28px; }
   .par { grid-template-columns: 1fr; }
 }
+
+/* BOTÃO FIXO DO WHATSAPP */
+.whats-fixo {
+  position: fixed; right: 20px; bottom: 20px; z-index: 50;
+  display: flex; align-items: center; gap: 10px;
+  padding: 13px 20px 13px 16px; border-radius: 40px;
+  background: var(--vinho); color: var(--creme); text-decoration: none;
+  font: 500 .74rem 'DM Sans', sans-serif; letter-spacing: 1.5px; text-transform: uppercase;
+  box-shadow: 0 6px 22px rgba(74,22,35,.35);
+  transition: transform .25s, background .25s;
+}
+.whats-fixo svg { width: 24px; height: 24px; flex: none; }
+.whats-fixo:hover { transform: translateY(-3px); background: var(--vinho-escuro); }
+@media (max-width: 760px) {
+  .whats-fixo { right: 14px; bottom: 14px; padding: 14px; }
+  .whats-fixo span { display: none; }
+}

@@ -9,6 +9,10 @@ campoDia.min = new Date().toISOString().split('T')[0];
 // Troque pelo número real (com 55 + DDD, só números). Este é fictício.
 const WHATSAPP = '5511999999999';
 
+// Botão fixo: abre uma conversa com mensagem de saudação
+document.getElementById('whats-fixo').href =
+  `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá! Vim pelo site e gostaria de mais informações.')}`;
+
 form.addEventListener('submit', function (evento) {
   evento.preventDefault(); // impede a página de recarregar
 
